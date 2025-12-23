@@ -2,3 +2,13 @@
 * @0xRAG
 * @yuga-cb
 * @murrlincoln
+
+# Default owners for everything
+* @caliph-witless0h
+
+# Core source
+src/** @caliph-witless0h
+
+# Tooling
+scripts/** @caliph-witless0h
+.github/** @caliph-witless0h
